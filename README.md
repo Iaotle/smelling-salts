@@ -5,11 +5,12 @@ it, the monitor often stays black with "No video input" when you come back to yo
 
 ## Install
 
-1. Download **[SmellingSalts.pkg](https://github.com/Iaotle/smelling-salts/releases/latest/download/SmellingSalts.pkg)** and open it.
-2. Click through the installer and enter your password.
+1. Download **[SmellingSalts.pkg](https://github.com/Iaotle/smelling-salts/releases/latest/download/SmellingSalts.pkg)**
+   and double-click it. macOS says it can't verify it (the package isn't signed by Apple): click **Done**.
+2. Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to SmellingSalts.pkg.
+3. Click **Open**, enter the Mac's password, and click through the installer.
 
-For now the package isn't signed by Apple yet, so macOS blocks it the first time: click **Done**, open
-**System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to SmellingSalts.pkg.
+You only do this once: updates install by themselves after that.
 
 A small flask appears in the menu bar. That's it: it starts by itself from now on and keeps itself up to date.
 
