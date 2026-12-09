@@ -12,7 +12,7 @@ it, the monitor often stays black with "No video input" when you come back to yo
 
 You only do this once: updates install by themselves after that.
 
-A small flask appears in the menu bar. That's it: it starts by itself from now on and keeps itself up to date.
+A small flask appears in the menu bar. It starts by itself from now on, also after a restart.
 
 Needs a Mac with Apple silicon and macOS 13 or later.
 
