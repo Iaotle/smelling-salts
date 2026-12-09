@@ -5,10 +5,8 @@ it, the monitor often stays black with "No video input" when you come back to yo
 
 ## Install
 
-1. Download **[SmellingSalts.pkg](https://github.com/Iaotle/smelling-salts/releases/latest/download/SmellingSalts.pkg)**.
-2. Right-click it, choose **Open**, then **Open** again. (A plain double-click is refused the first time, because the
-   package isn't signed by Apple.)
-3. Click through the installer and enter your password.
+1. Download **[SmellingSalts.pkg](https://github.com/Iaotle/smelling-salts/releases/latest/download/SmellingSalts.pkg)** and open it.
+2. Click through the installer and enter your password.
 
 A small flask appears in the menu bar. That's it: it starts by itself from now on and keeps itself up to date.
 
